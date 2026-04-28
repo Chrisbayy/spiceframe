@@ -1,6 +1,6 @@
 # spiceframe
 
-A new Flutter project.
+Proyecto basado en Letterbox. El objetivo de este proyecto es crear una aplicación con funcionalidades adicionales a letterbox y que mejores algunos aspectos de la misma.
 
 ## Getting Started
 
